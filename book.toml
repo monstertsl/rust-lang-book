@@ -1,0 +1,41 @@
+[book]
+title = "Rust 程序设计语言 简体中文版"
+authors = [
+    "Steve Klabnik",
+    "Carol Nichols",
+    "Chris Krycho",
+    "来自 Rust 社区的贡献（Rust 中文社区翻译）",
+]
+
+# 预处理器配置
+# 关键：renderers = ["epub"] 表示它们仅在生成EPUB时运行
+[preprocessor.links]
+renderers = ["html", "epub"] # 'links'是内置处理器，通常两者都保留
+
+[rust]
+edition = "2021"
+
+#[output.markdown]
+
+# EPUB 输出核心配置
+[output.epub]
+title = "Rust 程序设计语言 简体中文版"
+author = "Steve Klabnik, Carol Nichols 等（Rust 中文社区翻译）"
+language = "zh-CN"
+# 可选：添加封面（确保 src/images/cover.jpg 存在）
+cover-image = "img/cover.jpg"
+# 1. 直接复用所有现有CSS样式，顺序决定了覆盖优先级
+additional-css = [
+    "theme/2018-edition.css",     # 基础主题
+    "theme/semantic-notes.css",   # 笔记样式
+    "theme/listing.css",          # 代码块样式
+    "ferris.css",                 # 装饰性样式
+]
+use-default-css = true  # 启用mdBook的基础EPUB样式，有助于保证排版结构
+
+# 2. EPUB元数据与功能优化
+
+no-section-label = false  # 显示“Chapter X”标签，使章节结构更清晰
+curly-quotes = true       # 将直引号转换为更美观的弯引号
+epub-version = 3          # 使用现代EPUB3标准
+footnote-backrefs = true  # 在脚注处添加返回正文的链接
