@@ -2,6 +2,8 @@
 
 原始中文翻译项目[https://github.com/KaiserY/trpl-zh-cn/tree/main](https://github.com/KaiserY/trpl-zh-cn/tree/main)
 
+简体中文译本可以在 [https://kaisery.github.io/trpl-zh-cn/](https://kaisery.github.io/trpl-zh-cn/) 在线阅读
+
 英文原始项目：[https://github.com/rust-lang/book](https://github.com/rust-lang/book)
 
 
